@@ -1,0 +1,31 @@
+info:
+  name: Get All Categories
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: https://ecommerce.routemisr.com/api/v1/categories
+  params:
+    - name: limit
+      value: "2"
+      type: query
+      disabled: true
+    - name: page
+      value: "2"
+      type: query
+      disabled: true
+    - name: keyword
+      value: Books
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

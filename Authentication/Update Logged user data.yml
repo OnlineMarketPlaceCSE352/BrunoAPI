@@ -1,0 +1,25 @@
+info:
+  name: Update Logged user data
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: https://ecommerce.routemisr.com/api/v1/users/updateMe/
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYzYmFhNjRiMzk5NDYzMjE3NjEyMWZmZSIsIm5hbWUiOiJBaG1lZCBBYmQgQWwtTXV0aSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNjc4MjMyOTMxLCJleHAiOjE2ODYwMDg5MzF9.xn9aRihrI7eJQYgJSHgQMKDK2pcu8Ii_0_8xMV6K7hk
+  body:
+    type: json
+    data: |-
+      {
+          "name": "Ahmed Abd Al-Muti",
+          "email": "ahmedmutt2i2@gmail.com",
+          "phone": "01010700700"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

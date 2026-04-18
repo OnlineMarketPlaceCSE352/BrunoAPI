@@ -1,0 +1,61 @@
+info:
+  name: Get All Products
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: https://ecommerce.routemisr.com/api/v1/products
+  params:
+    - name: limit
+      value: "2"
+      type: query
+      disabled: true
+    - name: sort
+      value: -price
+      type: query
+      disabled: true
+    - name: fields
+      value: title,price
+      type: query
+      description: select fields
+      disabled: true
+    - name: price[gte]
+      value: "100"
+      type: query
+      description: filtering
+      disabled: true
+    - name: page
+      value: "2"
+      type: query
+      disabled: true
+    - name: keyword
+      value: new
+      type: query
+      disabled: true
+    - name: brand
+      value: 6212b6b488f2cee15c5db3c8
+      type: query
+      disabled: true
+    - name: price[lte]
+      value: "13"
+      type: query
+      disabled: true
+    - name: category[in]
+      value: 6212b67488f2cee15c5db3ba
+      type: query
+      disabled: true
+    - name: category[in]
+      value: 61f3157c6bdf4c518f9bbcb9
+      type: query
+      disabled: true
+  body:
+    type: text
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

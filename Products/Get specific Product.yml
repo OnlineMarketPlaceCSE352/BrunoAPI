@@ -1,0 +1,15 @@
+info:
+  name: Get specific Product
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: https://ecommerce.routemisr.com/api/v1/products/6428de2adc1175abc65ca05b
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

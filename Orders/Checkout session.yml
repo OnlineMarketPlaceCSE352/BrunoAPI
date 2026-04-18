@@ -1,0 +1,31 @@
+info:
+  name: Checkout session
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: https://ecommerce.routemisr.com/api/v1/orders/checkout-session/67b210df429eb834606c7a30?url=http://localhost:3000
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3YWE2YWM3ZmE3ODk1ZTgxZjY3YjRlNCIsIm5hbWUiOiJBaG1lZCBBYmQgQWwtTXV0aSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzM5NzIyOTU2LCJleHAiOjE3NDc0OTg5NTZ9.8gCtCXvX73cV79YPex9Bup3dlfzpLextZYxfk4RFKIo
+  params:
+    - name: url
+      value: http://localhost:3000
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+          "shippingAddress":{
+              "details": "details",
+              "phone": "01010700999",
+              "city": "Cairo"
+              }
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

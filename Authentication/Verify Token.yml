@@ -1,0 +1,18 @@
+info:
+  name: Verify Token
+  type: http
+  seq: 9
+
+http:
+  method: GET
+  url: https://ecommerce.routemisr.com/api/v1/auth/verifyToken
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3YWE2YWM3ZmE3ODk1ZTgxZjY3YjRlNCIsIm5hbWUiOiJBaG1lZCBBYmQgQWwtTXV0aSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzQwMzA5NzY0LCJleHAiOjE3NDgwODU3NjR9.H8l5j15g-Hu4eWGPUs46r8mVc2vqP_e3dyK-cZPnDSc
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,23 @@
+info:
+  name: Update cart product quantity
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: https://ecommerce.routemisr.com/api/v1/cart/6428ebc6dc1175abc65ca0b9
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YmQ1MDU2ZWQwZGMwMDE2YzY0ZGNmYiIsIm5hbWUiOiJBaG1lZCBBYmQgQWwtTXV0aSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzI0NDUzMzU4LCJleHAiOjE3MzIyMjkzNTh9.0voIAiLK3-H16QNb-YtNwI8pypBsVfcZRw6kaxjOSV0
+  body:
+    type: json
+    data: |-
+      {
+          "count": "1"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
