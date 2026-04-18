@@ -1,0 +1,26 @@
+info:
+  name: Add address
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: https://ecommerce.routemisr.com/api/v1/addresses
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY0MDdjZjZmNTE1YmRjZjM0N2MwOWYxNyIsImlhdCI6MTY3OTgwMTk0NCwiZXhwIjoxNjg3NTc3OTQ0fQ.h-1qeIQB1GqA4OheJ1cM4sT09MqeDphivHQTyAaurbM
+  body:
+    type: json
+    data: |-
+      {
+          "name": "Home",
+          "details": "Home details",
+          "phone": "01010700700",
+          "city": "Gizaa"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
